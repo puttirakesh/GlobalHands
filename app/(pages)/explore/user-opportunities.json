@@ -1,0 +1,15 @@
+[
+  {
+    "id": "user-1",
+    "title": "Teach English Online to Refugees",
+    "organization": "Refugee Aid Network",
+    "location": "Remote",
+    "type": "Education",
+    "duration": "3+ months",
+    "description": "Help refugees improve English via Zoom. 2 hours/week.",
+    "skills": ["Teaching", "English", "Patience"],
+    "postedBy": "sarah@example.com",
+    "postedAt": "2025-04-05",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=sarah"
+  }
+]
